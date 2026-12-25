@@ -1,0 +1,20 @@
+# Python 3.11 recommended; install a matching CUDA build of torch/torchvision if needed.
+numpy>=1.26,<3
+pandas>=2.2,<3
+scipy>=1.11,<2
+scikit-learn>=1.5,<2
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+packaging>=23
+Pillow>=10
+torch>=2.6,<3
+torchvision>=0.21,<1
+jupyterlab>=4,<5
+ipykernel>=6
+tqdm>=4.66
+pyarrow>=16
+transformers==4.57.1
+peft==0.18.0
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+accelerate>=1.1,<2
