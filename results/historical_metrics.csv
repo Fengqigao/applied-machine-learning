@@ -1,0 +1,13 @@
+project,model,test_accuracy,test_macro_f1,top3_accuracy,train_seconds,peak_gpu_allocated_mib,checkpoint_mib,trainable_pct,source
+02,custom_ova,0.6316,0.5203,,,,,,original notebook cell 19
+02,sklearn_ova,0.6305,0.5195,,,,,,original notebook cell 19
+02,custom_ovo,0.6237,0.5156,,,,,,original notebook cell 19
+03,mlp_two_branch,0.9785,0.9774,,,,,,original notebook cell 26
+03,mlp_without_height_weight,0.7464,0.7369,,,,,,original notebook cell 30
+04,mobilenet_frozen,0.8327,0.8313,0.9613,,,,,original notebook cell 17
+04,mobilenet_partial,0.8204,0.8182,0.9605,,,,,original notebook cell 17
+04,efficientnet_frozen,0.9242,0.9234,0.9916,,,,,original notebook cell 17
+04,efficientnet_partial,0.8986,0.8989,0.9877,,,,,original notebook cell 17
+05,distilbert_frozen,0.9120,0.9123,,273.0793,365.6152,255.4316,0.8866,original notebook cells 22 and 35
+05,distilbert_lora,0.9372,0.9372,,647.0850,991.0840,2.8368,1.0948,original notebook cells 22 and 35
+05,distilbert_full,0.9453,0.9452,,1012.6021,1712.8042,255.4316,100.0000,original notebook cells 22 and 35
